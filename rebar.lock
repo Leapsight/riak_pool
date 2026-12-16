@@ -10,7 +10,7 @@
   1},
  {<<"pooler">>,
   {git,"https://github.com/epgsql/pooler.git",
-       {ref,"bb2638c4b5977bcf4be1c3f1ea2ec54d4c49af77"}},
+       {ref,"cef8377e5a9c3864eb2c4ea6eab8b29c4ccc7486"}},
   0},
  {<<"riak_pb">>,
   {git,"https://github.com/Leapsight/riak_pb.git",
