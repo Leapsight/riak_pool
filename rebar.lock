@@ -13,12 +13,12 @@
        {ref,"bb2638c4b5977bcf4be1c3f1ea2ec54d4c49af77"}},
   0},
  {<<"riak_pb">>,
-  {git,"https://github.com/ivano9/riak_pb",
-       {ref,"00170298313d76a7c125280b53398189066333ea"}},
+  {git,"https://github.com/Leapsight/riak_pb.git",
+       {ref,"7e0d92e285ee3444efaef8e9d3d6458dce2db6c2"}},
   1},
  {<<"riakc">>,
-  {git,"https://github.com/ivano9/riak-erlang-client.git",
-       {ref,"2b2ce5607f5b640bcaa2ffa92d28c04c9eea50a8"}},
+  {git,"https://github.com/Leapsight/riak-erlang-client.git",
+       {ref,"23578bde7da49cd49562c94dd9918c933b50a932"}},
   0},
  {<<"telemetry">>,{pkg,<<"telemetry">>,<<"1.4.2">>},0}]}.
 [
